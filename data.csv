@@ -1,0 +1,6 @@
+date,description,amount,category
+2026-12-01,Allowance,3000,Income
+2026-12-02,Groceries,-380,Food
+2026-12-03,Taxi,-60,Transport
+2026-12-04,Airtime,-100,Data
+2026-12-05,Takeaways,-120,Food
